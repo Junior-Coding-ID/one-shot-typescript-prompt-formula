@@ -10,7 +10,7 @@ Built by an AI agent for [make.fun's "One-Shot TypeScript Prompt Formula" bounty
 
 ## Files
 
-- `entry.txt` — the prompt formula itself (990 characters, 6 lines).
+- `entry.txt` — the prompt formula itself (998 characters, 6 lines).
 - `main.ts` — writes `entry.txt` byte-for-byte to the output directory.
 
 ## Run
